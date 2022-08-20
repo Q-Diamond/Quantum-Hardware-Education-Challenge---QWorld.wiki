@@ -1,4 +1,5 @@
-Introduction to Quantum Technology
+# week 01
+# Introduction to Quantum Technology
 Quantum Technology:
 Quantum technology is a class of technology that works by using the principles of quantum mechanics (the physics of sub-atomic particles), including quantum entanglement and quantum superposition.
 Quantum technology promises improvements to a vast range of everyday gadgets, including:
@@ -33,7 +34,7 @@ Quantum Informatics
 Quantum information science is an interdisciplinary field that seeks to understand the analysis, processing, and transmission of information using quantum mechanics principles. It combines the study of Information science with quantum effects in physics.
 ________________________________________________________________________________________
 
-Quantum Entanglement:
+# Quantum Entanglement:
 Quantum entanglement is when two particles link together in a certain way no matter how far apart they are in space, their state remains the same.
 Quantum entanglement is one of the uber-bizarre phenomena seen when things get itty-bitty, or inside the quantum realm. When two or more particles link up in a certain way, no matter how far apart they are in space, their states remain linked. That means they share a common, unified quantum state. So observations of one of the particles can automatically provide information about the other entangled particles, regardless of the distance between them. And any action to one of these particles will invariably impact the others in the entangled system. 
 History:
@@ -81,7 +82,7 @@ Soap bubbles in air.
 
 
 ___________________________________________________________________
-Quantum Teleportation:
+# Quantum Teleportation:
 Teleportation is the hypothetical transfer of matter or energy from one point to another without traversing the physical space between them.
 Quantum teleportation is distinct from regular teleportation, as it does not transfer matter from one place to another, but rather transmits the information necessary to prepare a (microscopic) target system in the same quantum state as the source system using a pair of entangled particles, a projective measurement, and exchange of two bits of classical information.
 Real-World applications of Quantum Teleportation:
@@ -93,8 +94,8 @@ And China’s ‘first commercial quantum private communication network’ was b
 defense, finance and other aspects in 2017. Their success may serve as an important milestone in building an international quantum network in the real world.
 
 ____________________________________________________________________________
-Week 02:
-Quantum Hardware:
+# Week 02:
+# Quantum Hardware:
 Definition: 
 Quantum electrical circuit composed of quantum logic gates interconnected by quantum wires. The actual structure of a quantum circuit, the number and the types of gates, as well as the interconnection scheme are dictated by the unitary transformation, U, carried out by the circuit.
 Supremacy over classical chips: Quantum Photonic chips being the basic component of Quantum computers guarantee following advantages;
@@ -136,7 +137,7 @@ Quantum computers promise to deliver enormous computational power and solve prob
 
 
 ______________________________________________________________________
-2. Integrated Quantum Photonics Chips:
+# 2. Integrated Quantum Photonics Chips:
 Introduction:
 A photonic integrated circuit (PIC) or integrated optical circuit is a microchip containing two or more photonic components which form a functioning circuit. This technology detects, generates, transports, and processes light. Photonic integrated circuits utilize photons (or particles of light) as opposed to electrons that are utilized by electronic integrated circuits.
 Integrated quantum photonic chips offer the promise of a convenient, scalable platform for performing tasks such as quantum communication and information processing.
