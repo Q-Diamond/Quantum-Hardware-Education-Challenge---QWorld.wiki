@@ -1,28 +1,28 @@
-# week 01
+# week 01:
 # Introduction to Quantum Technology
-Quantum Technology:
+**Quantum Technology:**
 Quantum technology is a class of technology that works by using the principles of quantum mechanics (the physics of sub-atomic particles), including quantum entanglement and quantum superposition.
+
 Quantum technology promises improvements to a vast range of everyday gadgets, including:
-more reliable navigation and timing systems
-more secure communications
-more accurate healthcare imaging through quantum sensing
-more powerful computing.
+* more reliable navigation and timing systems.
+* more secure communications.
+* more accurate healthcare imaging through quantum sensing.
+* more powerful computing.
 
 [The four areas of quantum technology](https://www.chalmers.se/en/centres/wacqt/what%20is/the%20foru%20areas/Pages/default.aspx)
-Quantum computing
-Quantum simulation
-Quantum communication
-Quantum sensing
-Quantum computing
-Quantum computing is a rapidly-emerging technology that harnesses the laws of quantum mechanics to solve problems too complex for classical computers.
-Quantum simulation
-the study of quantum system in a programmable fashion.
-Quantum communication
-Quantum communication is a field of applied quantum physics closely related to quantum information processing and quantum teleportation.
 
-Quantum Sensing
+1. Quantum computing.
+2. Quantum simulation.
+3. Quantum communication.
+4. Quantum sensing.
 
-Quantum Sensing is an advanced sensor technology that vastly improves the accuracy of how we measure, navigate, study, explore, see, and interact with the world around us by sensing changes in motion, and electric and magnetic fields.
+**Quantum computing:** is a rapidly-emerging technology that harnesses the laws of quantum mechanics to solve problems too complex for classical computers.
+
+**Quantum simulation:** the study of quantum systems in a programmable fashion.
+
+**Quantum communication:** is a field of applied quantum physics closely related to quantum information processing and quantum teleportation.
+
+**Quantum Sensing:** is an advanced sensor technology that vastly improves the accuracy of how we measure, navigate, study, explore, see, and interact with the world around us by sensing changes in motion, and electric and magnetic fields.
 
 
 The other two core fields of Quantum Mechanics which play vital role in Quantum Technology are briefly described below;
